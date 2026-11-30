@@ -1,0 +1,24 @@
+{
+  "name": "Classroom Language - TH Lê Kim Lăng",
+  "short_name": "LKL EMI Pocket",
+  "description": "Bộ công cụ đút túi kỹ thuật số câu lệnh Tiếng Anh lớp học cho giáo viên Trường Tiểu học Lê Kim Lăng",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f8fe",
+  "theme_color": "#4f3cf5",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "/assets/aistudio/logo_truong_49a4ced0.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/aistudio/logo_truong_49a4ced0.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
