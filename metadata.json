@@ -1,0 +1,10 @@
+{
+  "name": "CLASSROOM LANGUAGE FOR LE KIM LANG'S PRIMARY TEACHERS IN DECEMBER",
+  "description": "Bộ công cụ đút túi kỹ thuật số câu lệnh Tiếng Anh lớp học cho giáo viên Trường Tiểu học Lê Kim Lăng tháng 12",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
